@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.1" fill="#d4d4d8"/>
+    </pattern>
+  </defs>
+  <!-- Crisp Carta E-Ink Paper Canvas -->
+  <rect width="1280" height="380" rx="18" fill="#fafaf9"/>
+  <rect width="1280" height="380" rx="18" fill="url(#dots)" opacity="0.65"/>
+  <rect x="1.5" y="1.5" width="1277" height="377" rx="17" fill="none" stroke="#18181b" stroke-width="2.5"/>
+
+  <!-- Left Editorial Margin Rule -->
+  <line x1="88" y1="48" x2="88" y2="332" stroke="#18181b" stroke-width="2"/>
+
+  <!-- Top Eyebrow Tag -->
+  <rect x="120" y="54" width="296" height="30" rx="15" fill="#18181b"/>
+  <text x="268" y="74" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#fafaf9">HACKMO LAB · DUAL-BOOT v1.0.1</text>
+
+  <!-- Brand Wordmark -->
+  <text x="120" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#09090b">HackMo OS</text>
+
+  <!-- Subtitle -->
+  <text x="122" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#3f3f46">Android Dual-Boot for reMarkable Paper Pure · Native C++ Core</text>
+
+  <!-- Horizontal Divider -->
+  <line x1="120" y1="238" x2="840" y2="238" stroke="#18181b" stroke-width="1.5"/>
+
+  <!-- Key Metrics Strip (Plain, Human-First Product Pillars) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="120" y="274" font-size="22" font-weight="800" fill="#09090b">Native Ink</text>
+    <text x="120" y="298" font-size="12.5" font-weight="500" fill="#52525b">Paper-Like Feel</text>
+
+    <text x="280" y="274" font-size="22" font-weight="800" fill="#09090b">Native C++</text>
+    <text x="280" y="298" font-size="12.5" font-weight="500" fill="#52525b">Fast &amp; Fluid</text>
+
+    <text x="465" y="274" font-size="22" font-weight="800" fill="#09090b">Reversible</text>
+    <text x="465" y="298" font-size="12.5" font-weight="500" fill="#52525b">Original OS Intact</text>
+
+    <text x="645" y="274" font-size="22" font-weight="800" fill="#09090b">5 Languages</text>
+    <text x="645" y="298" font-size="12.5" font-weight="500" fill="#52525b">EN · 中文 · DE · FR · ES</text>
+  </g>
+
+  <!-- Right Minimalist Tablet & Stylus Illustration -->
+  <g transform="translate(930, 44)">
+    <rect x="0" y="0" width="230" height="292" rx="16" fill="#ffffff" stroke="#18181b" stroke-width="3"/>
+    <rect x="14" y="16" width="202" height="252" rx="6" fill="#fafaf9" stroke="#d4d4d8" stroke-width="1.2"/>
+    <text x="24" y="34" font-family="monospace" font-size="10" font-weight="700" fill="#18181b">HACKMO OS</text>
+    <text x="182" y="34" font-family="monospace" font-size="10" fill="#52525b">98%</text>
+    <line x1="22" y1="42" x2="208" y2="42" stroke="#18181b" stroke-width="1"/>
+    <line x1="26" y1="78" x2="204" y2="78" stroke="#e4e4e7" stroke-width="1"/>
+    <line x1="26" y1="110" x2="204" y2="110" stroke="#e4e4e7" stroke-width="1"/>
+    <line x1="26" y1="142" x2="204" y2="142" stroke="#e4e4e7" stroke-width="1"/>
+    <line x1="26" y1="174" x2="204" y2="174" stroke="#e4e4e7" stroke-width="1"/>
+    <line x1="26" y1="206" x2="204" y2="206" stroke="#e4e4e7" stroke-width="1"/>
+    <path d="M 38 148 C 66 96, 92 182, 126 122 C 148 86, 170 144, 192 104" fill="none" stroke="#09090b" stroke-width="3.2" stroke-linecap="round"/>
+    <g transform="translate(185, 86) rotate(36)">
+      <rect x="0" y="-120" width="12" height="128" rx="4" fill="#18181b"/>
+      <polygon points="0,8 12,8 6,24" fill="#18181b"/>
+    </g>
+    <text x="115" y="254" text-anchor="middle" font-family="monospace" font-size="9.5" letter-spacing="1.8" fill="#52525b">HACKMO LAB</text>
+  </g>
+</svg>

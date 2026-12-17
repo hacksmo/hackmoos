@@ -1,0 +1,40 @@
+{
+  "product": "HackMo OS",
+  "studio": "HACKMO LAB",
+  "version": "v1.0.1",
+  "version_code": 10011,
+  "channel": "stable",
+  "type": "full-standalone-os",
+  "device": "RM12A",
+  "website": "https://www.hackmo.net",
+  "twitter": "https://x.com/XKudo91805",
+  "email": "contact@hackmo.net",
+  "wechat": "硬核水墨 (hackmolab)",
+  "xiaohongshu": "hackmolab",
+  "languages": [
+    "en",
+    "zh",
+    "de",
+    "fr",
+    "es"
+  ],
+  "archive": {
+    "filename": "hackmoos-v1.0.1-rm12a-full.tar.gz.enc",
+    "distribution": "private-presigned-oss-24h",
+    "release_page": "https://github.com/hacksmo/hackmoos/releases/tag/v1.0.1",
+    "sha256": "ef53f09f8ac37b0b15292598e6b92f7471b9ded3519df0bdbace5d009f81a18b",
+    "encrypted": true,
+    "cipher": "aes-256-cbc-pbkdf2-sha256-600000",
+    "signature": "ed25519-sha256sums",
+    "activation_gate": "ed25519-hardware-bound-inline",
+    "size_bytes": 2058307888
+  },
+  "runtime_patch": {
+    "filename": "hackmoos-v1.0.1-runtime-patch-rm12a.tar.gz.enc",
+    "applies_to": "v1.0.0",
+    "distribution": "private-presigned-oss-24h",
+    "sha256": "bb5d56f419cf069c85f54c95dbefa2f9f2ff681cdb9d24db54cd5bd6a2ec3b05",
+    "encrypted": true,
+    "size_bytes": 28705632
+  }
+}
